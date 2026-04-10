@@ -1,1 +1,73 @@
 /build
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java/Kotlin class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+build/
+
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc.)
+local.properties
+
+# Proguard folder
+proguard/
+
+# Log files
+*.log
+
+# Android Studio / IntelliJ files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Keystore files (IMPORTANT: keep secure)
+*.jks
+*.keystore
+
+# Navigation component args
+.navigation/
+
+# Kotlin metadata
+*.kotlin_module
+
+# External native build folder
+.externalNativeBuild/
+.cxx/
+
+# Captures (screenshots from Android Studio)
+captures/
+
+# Google Services (Firebase config sometimes sensitive)
+google-services.json
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# NDK
+obj/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
